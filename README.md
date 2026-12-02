@@ -40,9 +40,10 @@ Proyecto final/
 ├── diagramas/
 │   ├── diagrama_clases.png
 │   └── SGA_Diagrama_UML_Cardinalidades.pdf
-├── conftest.py              Deja importable el proyecto en pytest
 ├── main.py                  Menú de consola
 └── README.md
+
+Repositorio: <https://github.com/Link-Beast/Programacion-1>
 ```
 
 ## 2. Requisitos
