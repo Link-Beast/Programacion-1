@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Entornos virtuales
+.venv/
+venv/
+
+# Herramientas
+.pytest_cache/
+.pylint.d/
+.coverage
+htmlcov/
+
+# Editores
+.vscode/
+.idea/
+*.spyproject/
+
+# Sistema
+Thumbs.db
+desktop.ini
+
+# Base de datos: nunca subir credenciales reales
+# (database/conexion.py debe quedar con los valores locales de XAMPP)
