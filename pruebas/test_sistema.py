@@ -38,9 +38,7 @@ def crear_docente():
     return Docente("DOC001", "Dr. Lopez", "lopez@correo.com", "POO")
 
 
-# ----------------------------------------------------------------------
 # 1. Encapsulamiento y abstracción
-# ----------------------------------------------------------------------
 def test_estudiante_valido():
     """El getter devuelve el nombre y el atributo privado queda encapsulado."""
     estudiante = crear_estudiante()
@@ -66,9 +64,7 @@ def test_email_invalido_lanza_error():
         Estudiante("EST003", "Luis Pena", "correo-sin-arroba", "ING-SIS-03")
 
 
-# ----------------------------------------------------------------------
 # 2. Validación de calificaciones (composición)
-# ----------------------------------------------------------------------
 def test_calificacion_invalida():
     """Una nota mayor a 5.0 debe lanzar ValueError."""
     with pytest.raises(ValueError):
@@ -83,9 +79,7 @@ def test_calificacion_valida():
         calificacion.set_nota(-1.0)
 
 
-# ----------------------------------------------------------------------
 # 3. Composición y promedio
-# ----------------------------------------------------------------------
 def test_promedio_correcto():
     """La matrícula promedia sus propias calificaciones (composición R5)."""
     estudiante = crear_estudiante()
@@ -106,9 +100,7 @@ def test_calificaciones_son_internas():
     assert matricula.promedio() == 3.0
 
 
-# ----------------------------------------------------------------------
 # 4. Herencia y polimorfismo
-# ----------------------------------------------------------------------
 def test_mostrar_info_polimorfismo():
     """El mismo método responde distinto en Estudiante y en Docente."""
     estudiante = crear_estudiante()
@@ -124,9 +116,7 @@ def test_estudiante_hereda_de_persona():
     assert isinstance(crear_docente(), Persona)
 
 
-# ----------------------------------------------------------------------
 # 5. Asociación, agregación y cardinalidades
-# ----------------------------------------------------------------------
 def test_asociacion_curso_docente():
     """Curso y Docente quedan asociados en los dos sentidos (R3)."""
     docente = crear_docente()

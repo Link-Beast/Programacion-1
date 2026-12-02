@@ -34,9 +34,7 @@ REPO_CURSOS = CursoRepositorio()
 REPO_MATRICULAS = MatriculaRepositorio()
 
 
-# ----------------------------------------------------------------------
 # Utilidades de entrada y salida
-# ----------------------------------------------------------------------
 def mostrar_encabezado(titulo):
     """Imprime un encabezado corto para separar las pantallas."""
     print()
@@ -72,9 +70,7 @@ def leer_decimal(mensaje):
             print("  Debe escribir un número, por ejemplo 4.5")
 
 
-# ----------------------------------------------------------------------
 # Carga inicial desde MySQL
-# ----------------------------------------------------------------------
 def cargar_catalogo():
     """Trae de MySQL los estudiantes y cursos y los carga en los gestores."""
     for estudiante in REPO_ESTUDIANTES.listar_todos():
@@ -117,9 +113,7 @@ def datos_iniciales():
           f"{len(GESTOR_CURSOS.listar_matriculas())} matrículas.")
 
 
-# ----------------------------------------------------------------------
 # Módulo de estudiantes
-# ----------------------------------------------------------------------
 def registrar_estudiante():
     """Pide los datos, valida con la clase y guarda en MySQL."""
     mostrar_encabezado("REGISTRAR ESTUDIANTE")
@@ -205,9 +199,7 @@ def menu_estudiantes():
             print("  Opción no válida.")
 
 
-# ----------------------------------------------------------------------
 # Módulo de cursos (incluye docentes)
-# ----------------------------------------------------------------------
 def registrar_docente():
     """Registra un docente en MySQL para poder asignarle cursos (R3)."""
     mostrar_encabezado("REGISTRAR DOCENTE")
@@ -305,9 +297,7 @@ def menu_cursos():
             print("  Opción no válida.")
 
 
-# ----------------------------------------------------------------------
 # Módulo de matrículas
-# ----------------------------------------------------------------------
 def matricular_estudiante():
     """Crea la matrícula en memoria (R4/R6) y la guarda en MySQL."""
     mostrar_encabezado("MATRICULAR ESTUDIANTE")
@@ -410,9 +400,7 @@ def menu_matriculas():
             print("  Opción no válida.")
 
 
-# ----------------------------------------------------------------------
 # Módulo de reportes
-# ----------------------------------------------------------------------
 def reporte_promedios():
     """Muestra cada estudiante con su número de matrículas y su promedio."""
     mostrar_encabezado("REPORTE: PROMEDIOS POR ESTUDIANTE")
@@ -474,9 +462,7 @@ def menu_reportes():
             print("  Opción no válida.")
 
 
-# ----------------------------------------------------------------------
 # Menú principal
-# ----------------------------------------------------------------------
 def menu_principal():
     """Bucle principal del sistema con las cinco opciones del enunciado."""
     while True:
